@@ -1,20 +1,25 @@
-## Yossi Shemer
+# Yossi Shemer
 
-Product and marketing · Israel
+I work in product marketing in Israel. I use interviews and surveys to decide what a product should offer, then build the ads, landing pages and prototypes with AI.
 
-I work where research meets messaging: understanding who a product is for, deciding what to build, and finding how to explain it. I build prototypes with AI coding agents so ideas can be tested early. I'm currently in From Prompt to Production at the Google and Reichman AI Tech School, run with Wix and Base44, where teams take a nonprofit's need from discovery to a working product.
+### IQly · What does a “free IQ test” actually give you?
 
-Since 2019 I've worked at the Yachdav Association (Rashi Foundation) with adults with special needs, where I also coordinate shifts. In 2026 I proposed an AI strategy to its management and joined its AI steering committee.
+For an ad-tech challenge, I put the terms next to the start button. Anyone can take the quiz and see how many answers they got right. A free account unlocks the illustrative score range. I used the same promise in the ad and on the page, then designed three A/B tests around the score reveal, quiz length, and signup timing. The prototype is live. The experiments haven’t run.
 
-### Recent work
+[See the ad](https://yosishe.github.io/iqly-flow/ads/ad-1080x1920.png) · [Try the funnel](https://yosishe.github.io/iqly-flow/) · [Read the three test designs](https://yosishe.github.io/iqly-flow/writeups/part2-ab-tests-writeup.html)
 
-- **Members site for a career-change community.** A needs survey (N=19) put lectures first and mentoring last (16 and 3 of 19), so the planned mentoring bot gave way to events and a member directory. Live behind a member login.
-- **Shift scheduling for a 24/7 care facility.** The coordinators were happy with their paid tool, so the bar for switching was high. I wrote the spec from a recorded meeting with them and set the pilot's pass criteria before any code.
-- **Audience messaging for a business-consulting firm.** Three audiences, a value message for each, and short videos to replace the firm's text messages.
-- **Research tooling for a rare-disease nonprofit (Yad LeNeshima),** as a volunteer. A tagging layer for the research literature, built with the chief scientist, with results turned into decision decks over eight feedback rounds.
-- **AI workshops since 2024,** for non-technical and developer audiences.
-- **Quiz funnel for a free IQ test,** built against an ad-tech company's challenge brief. Positioned on trust: what is free is said up front and nothing is blurred. Three A/B test designs with decision rules and a measurement spec. A prototype; no live experiment was run.
+### Out for Career · A survey changed the launch
 
-Most of this work holds client or member data, so the repositories are private. I'm glad to walk through the specs and decisions in conversation.
+A mentoring bot was on the roadmap for a community of alumni entering tech. In my survey of 19 alumni, 16 wanted lectures and 3 wanted mentoring. I recommended putting events first. As founding product lead, I shaped the members’ site and made a 15-second teaser for the community.
 
-Hebrew and English · [LinkedIn](https://www.linkedin.com/in/yossi--shemer)
+[Watch the teaser](https://yosi-out-for-career.vercel.app/teaser.mp4) · [Watch the 63-second product demo with sample profiles](https://yosi-out-for-career.vercel.app/demo.mp4)
+
+### A men’s circle in Be’er Sheva · Inviting someone to a first conversation
+
+The facilitator and I built the page around a simple invitation. “You don’t have to carry it all alone.” The main button invites visitors to talk with him. After launch, we added an answer to his question about what happens after the 20 sessions.
+
+[Read the landing page in Hebrew](https://menhoodb7.fyi/)
+
+I’m currently building a product for a nonprofit through *From Prompt to Production* at the Google and Reichman AI Tech School, in collaboration with Wix and Base44.
+
+[Portfolio](https://yosishe.github.io/) · [LinkedIn](https://www.linkedin.com/in/yossi--shemer)
